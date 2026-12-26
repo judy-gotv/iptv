@@ -1,38 +1,17 @@
-#=================================
-# 🖥️ Developed by: Abu SAEEID X Noob
-# 🔗 GitHub/Telegram: @abusaeeidx
-# 📡 IPTV Telegram Channels: @xfireflixbd
-# 🕒 Last Updated: 2026-08-27 12:56:36 PM (BD Time)
-# 📺 Channels Count : 13
-# 📜 Disclaimer:
-# 🎯 This tool does NOT host any content.
-# 📌 It aggregates publicly available data for informational purposes only.
-# 📩 For any issues or concerns, please contact the developer.
-#==================================
-#EXTM3U
-#EXTINF:-1 tvg-id="daystar-tv" tvg-logo="https://a.jsrdn.com/hls/23240/daystar-tv/poster_20251209_232015.png" group-title="Featured",Daystar TV
-https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8
-#EXTINF:-1 tvg-id="daystar-espanol" tvg-logo="https://a.jsrdn.com/hls/23240/daystar-espanol/poster_20251209_232550.png" group-title="Featured",Daystar Español
-https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8
-#EXTINF:-1 tvg-id="china-travel" tvg-logo="https://a.jsrdn.com/hls/23232/china-travel/poster_20251105_004701.jpg" group-title="Featured",China Travel
-https://amg01314-amg01314c7-distrotv-us-10219.playouts.now.amagi.tv/playlist/amg01314-cgtn-cgtnchinatravel-distrotvus/playlist.m3u8
-#EXTINF:-1 tvg-id="cgtn" tvg-logo="https://a.jsrdn.com/hls/23094/cgtn/poster_20230314_210547.jpg" group-title="News & Opinion",CGTN
-https://global.cgtn.cicc.media.caton.cloud/master/cgtn.m3u8
-#EXTINF:-1 tvg-id="cctv-4" tvg-logo="https://a.jsrdn.com/hls/23094/cctv-4/poster_20221207_173702.jpg" group-title="News & Opinion",CCTV-4
-https://global.cgtn.cicc.media.caton.cloud/master/cgtn-america.m3u8
-#EXTINF:-1 tvg-id="cgtn-espanol" tvg-logo="https://a.jsrdn.com/hls/23094/cgtn-espanol/poster_20221206_220516.jpg" group-title="News & Opinion",CGTN Español
-https://global.cgtn.cicc.media.caton.cloud/master/cgtn-espanol.m3u8
-#EXTINF:-1 tvg-id="cgtn-global-biz" tvg-logo="https://a.jsrdn.com/hls/23232/cgtn-global-biz/poster_20251105_004203.jpg" group-title="Business",CGTN Global Biz
-https://amg01314-amg01314c6-distrotv-us-10220.playouts.now.amagi.tv/playlist/amg01314-cgtn-cgtnglobalbiz-distrotvus/playlist.m3u8
-#EXTINF:-1 tvg-id="cgtn-espanol" tvg-logo="https://a.jsrdn.com/hls/23094/cgtn-espanol/poster_20221206_220516.jpg" group-title="Español",CGTN Español
-https://global.cgtn.cicc.media.caton.cloud/master/cgtn-espanol.m3u8
-#EXTINF:-1 tvg-id="china-travel" tvg-logo="https://a.jsrdn.com/hls/23232/china-travel/poster_20251105_004701.jpg" group-title="Food & Travel",China Travel
-https://amg01314-amg01314c7-distrotv-us-10219.playouts.now.amagi.tv/playlist/amg01314-cgtn-cgtnchinatravel-distrotvus/playlist.m3u8
-#EXTINF:-1 tvg-id="daystar-tv" tvg-logo="https://a.jsrdn.com/hls/23240/daystar-tv/poster_20251209_232015.png" group-title="Spirituality",Daystar TV
-https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8
-#EXTINF:-1 tvg-id="daystar-espanol" tvg-logo="https://a.jsrdn.com/hls/23240/daystar-espanol/poster_20251209_232550.png" group-title="Spirituality",Daystar Español
-https://live-mcl.cdn01.net/smarttv/64wj6m6d8/playlist.m3u8
-#EXTINF:-1 tvg-id="cgtn-documentary" tvg-logo="https://a.jsrdn.com/hls/23094/cgtn-documentary/poster_20230314_210540.jpg" group-title="Documentaries",CGTN Documentary
-https://global.cgtn.cicc.media.caton.cloud/master/cgtn-documentary.m3u8
-#EXTINF:-1 tvg-id="discovering-china" tvg-logo="https://a.jsrdn.com/hls/23232/discovering-china/poster_20251105_005014.jpg" group-title="Documentaries",Discovering China
-https://amg01314-amg01314c8-distrotv-us-10218.playouts.now.amagi.tv/playlist/amg01314-cgtn-cgtndiscoveringchina-distrotvus/playlist.m3u8
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200166-BUR 1798320387 3570979535</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
