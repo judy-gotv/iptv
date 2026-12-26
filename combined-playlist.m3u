@@ -3,7 +3,7 @@
 # 🖥️ Developed by: Abu SAEEID X Noob
 # 🔗 GitHub/Telegram: @abusaeeidx
 # 📡 IPTV Telegram Channels: @xfireflixbd
-# 🕒 Last Updated: 2026-12-25 09:51:46 AM (BD Time)
+# 🕒 Last Updated: 2026-12-26 09:49:36 AM (BD Time)
 # 📺 Channels Count : 83
 # 📜 Disclaimer:
 # 🎯 This tool does NOT host any content.
@@ -181,7 +181,7 @@ https://streams2.sofast.tv/vglive-sk-461164/index.m3u8
 # 🖥️ Developed by: Abu SAEEID X Noob
 # 🔗 GitHub/Telegram: @abusaeeidx
 # 📡 IPTV Telegram Channels: @xfireflixbd
-# 🕒 Last Updated: 2026-12-25 09:51:45 AM (BD Time)
+# 🕒 Last Updated: 2026-12-26 09:49:35 AM (BD Time)
 # 📺 Channels Count : 1
 # 📜 Disclaimer:
 # 🎯 This tool does NOT host any content.
@@ -195,7 +195,7 @@ https://senato-live.morescreens.com/SENATO_1_001/playlist.m3u8
 # 🖥️ Developed by: Abu SAEEID X Noob
 # 🔗 GitHub/Telegram: @abusaeeidx
 # 📡 IPTV Telegram Channels: @xfireflixbd
-# 🕒 Last Updated: 2026-12-25 09:51:46 AM (BD Time)
+# 🕒 Last Updated: 2026-12-26 09:49:36 AM (BD Time)
 # 📺 Channels Count : 88
 # 📜 Disclaimer:
 # 🎯 This tool does NOT host any content.
@@ -239,6 +239,8 @@ https://a-cdn.klowdtv.com/live3/entrepreneurtv_720p/playlist.m3u8
 https://a-cdn.klowdtv.com/live2/estv_720p/playlist.m3u8
 #EXTINF:-1 group-title="klowdtv",-1 tvg-id="EuronewsEnglish.fr@SD",Euronews English (720p)
 https://a-cdn.klowdtv.com/live3/euronews_720p/playlist.m3u8
+#EXTINF:-1 group-title="klowdtv",-1 tvg-id="",FaithNFreedomTV (720p)
+https://a-cdn.klowdtv.com/live3/fnf_720p/playlist.m3u8
 #EXTINF:-1 group-title="klowdtv",-1 tvg-id="FightNetwork.ca@SD",Fight Network (720p)
 https://a-cdn.klowdtv.com/live2/fight_720p/playlist.m3u8
 #EXTINF:-1 group-title="klowdtv",-1 tvg-id="FITE247.us@SD",FITE 24/7 (720p)
@@ -247,8 +249,6 @@ https://a-cdn.klowdtv.com/live2/fite247_720p/playlist.m3u8
 https://a-cdn.klowdtv.com/live2/france24_720p/playlist.m3u8
 #EXTINF:-1 group-title="klowdtv",-1 tvg-id="France24.fr@Spanish",France 24 Espanol (720p)
 https://a-cdn.klowdtv.com/live2/france24sp_720p/playlist.m3u8
-#EXTINF:-1 group-title="klowdtv",-1 tvg-id="",FaithNFreedomTV (720p)
-https://a-cdn.klowdtv.com/live3/fnf_720p/playlist.m3u8
 #EXTINF:-1 group-title="klowdtv",-1 tvg-id="FTFSports.us@SD",FTF Sports (720p)
 https://a-cdn.klowdtv.com/live2/ftf_720p/playlist.m3u8
 #EXTINF:-1 group-title="klowdtv",-1 tvg-id="FunRoads.us@SD",Fun Roads TV (720p)
@@ -383,7 +383,7 @@ https://amg00218-wptenterprisesi-worldpokertour-klowdtv-5619e.amagi.tv/playlist/
 # Developed By: ABU SAEEiD × Rifaz
 # GitHub @abusaeeidx
 # IPTV Telegram Channels: @xfireflixbd
-# Last Updated: 2026-12-26 02:13 AM (BD Time)
+# Last Updated: 2026-12-26 06:11 AM (BD Time)
 # Disclaimer:
 # This tool does NOT host any content.
 # It aggregates publicly available data for informational purposes only.
@@ -1067,34 +1067,34 @@ https://stream.shariarsuvo.com/hls6/rajdhaniweb.m3u8
 https://ekusheyserver.com/etvlivesn.m3u8
 #EXTINF:-1 tvg-name="Bein Sports Extra 2" group-title="BD",Bein Sports Extra 2
 https://bein-esp-xumo.amagi.tv/playlistR1080p.m3u8
-#EXTINF:-1 tvg-name="Pardesi TV" group-title="BD",Pardesi TV
-http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8
-#EXTINF:-1 tvg-name="Sony TV HD" group-title="BD",Sony TV HD
-http://premimum.online:80/live/jen12345/jen54321/98854.ts
 #EXTINF:-1 tvg-name="MTRSPT" group-title="BD",MTRSPT
 https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8
+#EXTINF:-1 tvg-name="Pardesi TV" group-title="BD",Pardesi TV
+http://stream.pardesitv.online/pardesi/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Horse & Country" group-title="BD",Horse & Country
 https://hncfree-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Sony TV HD" group-title="BD",Sony TV HD
+http://premimum.online:80/live/jen12345/jen54321/98854.ts
 #EXTINF:-1 tvg-name="Hindi Hits HD" group-title="BD",Hindi Hits HD
 http://146.59.253.52:8080/hindihitshd/index.m3u8
-#EXTINF:-1 tvg-name="Music TV" group-title="BD",Music TV
-http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
-#EXTINF:-1 tvg-name="Trace Sport" group-title="BD",Trace Sport
-https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="DW" group-title="BD",DW
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
-#EXTINF:-1 tvg-name="Cricket Gold" group-title="BD",Cricket Gold
-https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
-#EXTINF:-1 tvg-name="Radio BBC" group-title="BD",Radio BBC
-https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_vlow_sbr_v1/cfs/bbc_world_service_news_internet.m3u8
+#EXTINF:-1 tvg-name="Music TV" group-title="BD",Music TV
+http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
 #EXTINF:-1 tvg-name="Bhojpuri Cinema" group-title="BD",Bhojpuri Cinema
 https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-name="Trace Sport" group-title="BD",Trace Sport
+https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="Radio BBC" group-title="BD",Radio BBC
+https://a.files.bbci.co.uk/ms6/live/3441A116-B12E-4D2F-ACA8-C1984642FA4B/audio/simulcast/hls/nonuk/audio_syndication_vlow_sbr_v1/cfs/bbc_world_service_news_internet.m3u8
 #EXTINF:-1 tvg-name="30A Music" group-title="BD",30A Music
 https://30a-tv.com/music.m3u8
-#EXTINF:-1 tvg-name="Rongeen TV" group-title="BD",Rongeen TV
-https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
+#EXTINF:-1 tvg-name="Cricket Gold" group-title="BD",Cricket Gold
+https://tvsen6.aynaott.com/M2W2UR49dmeKbZnmdRzN/index.m3u8
 #EXTINF:-1 tvg-name="Animal Planet HD" group-title="BD",Animal Planet HD
 https://tiger-hub.vercel.app@vodzong.mjunoon.tv:8087/streamtest/Animal-Planet-158-3/playlist.m3u8
+#EXTINF:-1 tvg-name="Rongeen TV" group-title="BD",Rongeen TV
+https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="TNT Music" group-title="BD",TNT Music
 https://tntm.mediacdn.ru/cdn/tntmusic/playlist.m3u8
 #EXTINF:-1 tvg-id="ae-us-eastern-feed" tvg-name="A&E US Eastern Feed SD" group-title="TVPass",A&E US Eastern Feed SD
@@ -2537,7 +2537,7 @@ https://jmp2.uk/str-6535.m3u8
 # 🖥 Developed by: Abu SAEEID X Noob
 # 🔗 GitHub/Telegram: @abusaeeidx
 # 📡 IPTV Telegram Channels: @xfireflixbd
-# 🕒 Last Updated: 2026-12-25 09:36 AM (BD Time)
+# 🕒 Last Updated: 2026-12-26 09:33 AM (BD Time)
 # 📜 Disclaimer:
 # 🎯 This tool does NOT host any content.
 # 📌 It aggregates publicly available data for informational purposes only.
@@ -9782,7 +9782,7 @@ https://dbrb49pjoymg4.cloudfront.net/10001/99951424/hls/playlist.m3u8?includeAss
 # 🖥️ Developed by: Abu SAEEID X Noob
 # 🔗 GitHub/Telegram: @abusaeeidx
 # 📡 IPTV Telegram Channels: @xfireflixbd
-# 🕒 Last Updated: 2026-12-25 09:51:46 AM (BD Time)
+# 🕒 Last Updated: 2026-12-26 09:49:36 AM (BD Time)
 # 📺 Channels Count : 174
 # 📜 Disclaimer:
 # 🎯 This tool does NOT host any content.
@@ -10143,7 +10143,7 @@ https://livestream.telvue.com/yumaaz2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playl
 # 🖥️ Developed by: Abu SAEEID X Noob
 # 🔗 GitHub/Telegram: @abusaeeidx
 # 📡 IPTV Telegram Channels: @xfireflixbd
-# 🕒 Last Updated: 2026-12-25 09:51:46 AM (BD Time)
+# 🕒 Last Updated: 2026-12-26 09:49:36 AM (BD Time)
 # 📺 Channels Count : 8
 # 📜 Disclaimer:
 # 🎯 This tool does NOT host any content.
@@ -10563,7 +10563,7 @@ https://amg02042-amg02042c33-lg-us-10470.playouts.now.amagi.tv/playlist/amg02042
 # 🖥️ Developed by: Abu SAEEID X Noob
 # 🔗 GitHub/Telegram: @abusaeeidx
 # 📡 IPTV Telegram Channels: @xfireflixbd
-# 🕒 Last Updated: 2026-12-25 09:51:46 AM (BD Time)
+# 🕒 Last Updated: 2026-12-26 09:49:36 AM (BD Time)
 # 📺 Channels Count : 23
 # 📜 Disclaimer:
 # 🎯 This tool does NOT host any content.
@@ -10659,7 +10659,7 @@ https://amg01314-amg01314c8-distrotv-us-10218.playouts.now.amagi.tv/playlist/amg
 # 🖥 Developed by: Abu SAEEID X Noob
 # 🔗 GitHub/Telegram: @abusaeeidx
 # 📡 IPTV Telegram Channels: @xfireflixbd
-# 🕒 Last Updated: 2026-12-25 09:36 AM (BD Time)
+# 🕒 Last Updated: 2026-12-26 09:33 AM (BD Time)
 # 📜 Disclaimer:
 # 🎯 This tool does NOT host any content.
 # 📌 It aggregates publicly available data for informational purposes only.
@@ -20553,12 +20553,28 @@ http://fl41.moveonjoy.com/MI_DETROIT_ABC/index.m3u8
 https://fl2.moveonjoy.com/TN_Nashville_FOX/index.m3u8
 #EXTINF:-1 group-title="Moveonjoy",-1 tvg-id="YesNetwork.us@SD",Yes Network
 https://fl31.moveonjoy.com/YES_NETWORK/index.m3u8
-404: Not Found
+
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+ "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+<html>
+  <head>
+    <title>503 Backend.max_conn reached</title>
+  </head>
+  <body>
+    <h1>Error 503 Backend.max_conn reached</h1>
+    <p>Backend.max_conn reached</p>
+    <h3>Error 54113</h3>
+    <p>Details: cache-bur-kbur8200086-BUR 1798253341 2463610167</p>
+    <hr>
+    <p>Varnish cache server</p>
+  </body>
+</html>
 #=================================
 # 🖥 Developed by: Abu SAEEID X Noob
 # 🔗 GitHub/Telegram: @abusaeeidx
 # 📡 IPTV Telegram Channels: @xfireflixbd
-# 🕒 Last Updated: 2026-12-25 11:26 AM (BD Time)
+# 🕒 Last Updated: 2026-12-26 11:22 AM (BD Time)
 # 📜 Disclaimer:
 # 🎯 This tool does NOT host any content.
 # 📌 It aggregates publicly available data for informational purposes only.
@@ -23218,8 +23234,8 @@ https://jmp2.uk/plex-5e20b730f2f8d5003d739db7-69ae550d4f342aa128c21ac6.m3u8
 https://jmp2.uk/plex-64305451fc3be5947773c339-69aed20de657bab5f7a9b7ee.m3u8
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-69d93e13a5c870fb1e88f873-us" tvg-id="6a1610bebdf296985fd95603-69d93e13a5c870fb1e88f873" tvg-chno="" tvg-name="Living With Evil" tvg-logo="https://provider-static.plex.tv/epg/cms/production/8476d5ef-088a-4f8e-9cf3-e87184aad49c/LivingWithEvil_Logo_Dark_1500x1000.png" group-title="Plex-All",Living With Evil
 https://jmp2.uk/plex-6a1610bebdf296985fd95603-69d93e13a5c870fb1e88f873.m3u8
-#EXTINF:-1 channel-id="6a1610bebdf296985fd95603-62a22a2ed95f6a0c0146cc73-us" tvg-id="6a1610bebdf296985fd95603-62a22a2ed95f6a0c0146cc73" tvg-chno="" tvg-name="Local Now Charlotte" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4bcf4eca-d351-43a2-a444-6cd5fa1382ed/LN_Charlotte_logo_dark.png" group-title="Plex-All",Local Now Charlotte
-https://jmp2.uk/plex-6a1610bebdf296985fd95603-62a22a2ed95f6a0c0146cc73.m3u8
+#EXTINF:-1 channel-id="6a1610bebdf296985fd95603-62ab93e1746f38834a14c316-us" tvg-id="6a1610bebdf296985fd95603-62ab93e1746f38834a14c316" tvg-chno="" tvg-name="Local Now Bend" tvg-logo="https://provider-static.plex.tv/epg/cms/production/b38b7550-b93c-4dc9-a625-dc85eabd87c7/LN_Bend_logo_dark.png" group-title="Plex-All",Local Now Bend
+https://jmp2.uk/plex-6a1610bebdf296985fd95603-62ab93e1746f38834a14c316.m3u8
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-6b1850ed49bc70a6ef3f8333-us" tvg-id="6a1610bebdf296985fd95603-6b1850ed49bc70a6ef3f8333" tvg-chno="" tvg-name="Locked On College Sports" tvg-logo="https://provider-static.plex.tv/epg/cms/production/c5b52de7-d541-4fc4-9080-95dd2a1bc23a/CS-KO_-_Ross_JacksonWHITERDX.png" group-title="Plex-All",Locked On College Sports
 https://jmp2.uk/plex-6a1610bebdf296985fd95603-6b1850ed49bc70a6ef3f8333.m3u8
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-6b1853cf49bc70a6ef3f8339-us" tvg-id="6a1610bebdf296985fd95603-6b1853cf49bc70a6ef3f8339" tvg-chno="" tvg-name="Locked On MLB" tvg-logo="https://provider-static.plex.tv/epg/cms/production/669249dd-11ac-40d6-8721-5d48feab35c5/MLB-Logo_-_Ross_Jackson_color_whte_textRDX.png" group-title="Plex-All",Locked On MLB
@@ -25836,10 +25852,6 @@ https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-6aaa1f33083227098739435d.m3u8
 https://jmp2.uk/plex-6430aa45fc3be5947780904e-6aaa1f33083227098739435d.m3u8
 #EXTINF:-1 channel-id="64305451fc3be5947773c339-6aaa1f33083227098739435d-gb" tvg-id="64305451fc3be5947773c339-6aaa1f33083227098739435d" tvg-chno="" tvg-name="VEEPS Concert Pass" tvg-logo="https://provider-static.plex.tv/epg/cms/production/6fba9fc8-1826-423c-9924-655ebbfd3066/VEEPS_Concert_Pass_1920x1080_ColorWHT_REDRDX.png" group-title="Plex-All",VEEPS Concert Pass
 https://jmp2.uk/plex-64305451fc3be5947773c339-6aaa1f33083227098739435d.m3u8
-#EXTINF:-1 channel-id="6a1610bebdf296985fd95603-62441750cc4140a6505193e4-us" tvg-id="6a1610bebdf296985fd95603-62441750cc4140a6505193e4" tvg-chno="" tvg-name="Very Carolina by WXII" tvg-logo="https://provider-static.plex.tv/epg/cms/staging/30a138c8-b946-4763-8079-ffb2e3115b97/WXII_carolina_logo.png" group-title="Plex-All",Very Carolina by WXII
-https://jmp2.uk/plex-6a1610bebdf296985fd95603-62441750cc4140a6505193e4.m3u8
-#EXTINF:-1 channel-id="6a1610bebdf296985fd95603-6243f13c02c2415bd217305a-us" tvg-id="6a1610bebdf296985fd95603-6243f13c02c2415bd217305a" tvg-chno="" tvg-name="Very Carolina by WYFF 4" tvg-logo="https://provider-static.plex.tv/epg/cms/production/28b53b83-039b-4abf-846b-5c7e5866783a/WYFF_carolina_logo.png" group-title="Plex-All",Very Carolina by WYFF 4
-https://jmp2.uk/plex-6a1610bebdf296985fd95603-6243f13c02c2415bd217305a.m3u8
 #EXTINF:-1 channel-id="643054b1fc3be59477853717-68251044ae4546e02a6ba4f7-es" tvg-id="643054b1fc3be59477853717-68251044ae4546e02a6ba4f7" tvg-chno="" tvg-name="Viajes & Sabores" tvg-logo="https://provider-static.plex.tv/epg/cms/production/03e84b82-8da3-432d-9dfe-fb32927f106e/Logo_Viajes_Sabores_1500x1000_DarkBackground_-_Belen_Bruno.png" group-title="Plex-All",Viajes & Sabores
 https://jmp2.uk/plex-643054b1fc3be59477853717-68251044ae4546e02a6ba4f7.m3u8
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-62c47062085f5c338b9c6360-us" tvg-id="6a1610bebdf296985fd95603-62c47062085f5c338b9c6360" tvg-chno="" tvg-name="VICE" tvg-logo="https://provider-static.plex.tv/epg/cms/production/7d2a038b-fd7a-4a79-8c7a-2ce78037ec2d/vice_logo_lightrdx.png" group-title="Plex-All",VICE
@@ -25912,8 +25924,6 @@ https://jmp2.uk/plex-647f8d22a2fc3fadb4721685-5fd115b8b7ef8d002dcf1817.m3u8
 https://jmp2.uk/plex-6430aa45fc3be5947780904e-5fd115b8b7ef8d002dcf1817.m3u8
 #EXTINF:-1 channel-id="64305451fc3be5947773c339-5fd115b8b7ef8d002dcf1817-gb" tvg-id="64305451fc3be5947773c339-5fd115b8b7ef8d002dcf1817" tvg-chno="" tvg-name="Waypoint TV" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/waypointtv_logo_dark.png" group-title="Plex-All",Waypoint TV
 https://jmp2.uk/plex-64305451fc3be5947773c339-5fd115b8b7ef8d002dcf1817.m3u8
-#EXTINF:-1 channel-id="6a1610bebdf296985fd95603-6b00dea32f91e9b6efde59d7-us" tvg-id="6a1610bebdf296985fd95603-6b00dea32f91e9b6efde59d7" tvg-chno="" tvg-name="WCNC" tvg-logo="https://provider-static.plex.tv/epg/cms/production/bd3bb9b8-ba75-46ea-8de8-07713499880d/WCNC_Channel_Logo_1C_WhiteRDX.png" group-title="Plex-All",WCNC
-https://jmp2.uk/plex-6a1610bebdf296985fd95603-6b00dea32f91e9b6efde59d7.m3u8
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-5f0ff266d71dcb00449ec030-us" tvg-id="6a1610bebdf296985fd95603-5f0ff266d71dcb00449ec030" tvg-chno="" tvg-name="WeatherSpy" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3b058b7e-f61e-4257-ae0c-894dd648565f/jukin_weatherspy_2_white.png" group-title="Plex-All",WeatherSpy
 https://jmp2.uk/plex-6a1610bebdf296985fd95603-5f0ff266d71dcb00449ec030.m3u8
 #EXTINF:-1 channel-id="697140a85d851f5e69414688-5f0ff266d71dcb00449ec030-au" tvg-id="697140a85d851f5e69414688-5f0ff266d71dcb00449ec030" tvg-chno="" tvg-name="WeatherSpy" tvg-logo="https://provider-static.plex.tv/epg/cms/production/3b058b7e-f61e-4257-ae0c-894dd648565f/jukin_weatherspy_2_white.png" group-title="Plex-All",WeatherSpy
@@ -26118,8 +26128,6 @@ https://jmp2.uk/plex-6a1610bebdf296985fd95603-65829ef26b91be4547aa153a.m3u8
 https://jmp2.uk/plex-697140a85d851f5e69414688-69ef8b53bc3725a10d8b1ea5.m3u8
 #EXTINF:-1 channel-id="64305451fc3be5947773c339-69ef8b53bc3725a10d8b1ea5-gb" tvg-id="64305451fc3be5947773c339-69ef8b53bc3725a10d8b1ea5" tvg-chno="" tvg-name="Wrestling Legends TV" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4342334a-34a6-458a-8e2b-b0adad8e3d40/Wrestling_Legends_TV_channel_logo_4c_1500x1000RDX.png" group-title="Plex-All",Wrestling Legends TV
 https://jmp2.uk/plex-64305451fc3be5947773c339-69ef8b53bc3725a10d8b1ea5.m3u8
-#EXTINF:-1 channel-id="6a1610bebdf296985fd95603-61f9a6aec68d91e31d4cc86e-us" tvg-id="6a1610bebdf296985fd95603-61f9a6aec68d91e31d4cc86e" tvg-chno="" tvg-name="WSOC Channel 9" tvg-logo="https://provider-static.plex.tv/epg/cms/production/4bca5094-21a4-4a04-9616-427bcb2f06f7/WSOC_-_Channel_Logo_-_Dark_-_Matthew_Dominguez.png" group-title="Plex-All",WSOC Channel 9
-https://jmp2.uk/plex-6a1610bebdf296985fd95603-61f9a6aec68d91e31d4cc86e.m3u8
 #EXTINF:-1 channel-id="6a1610bebdf296985fd95603-5eea605474085f0040ddc770-us" tvg-id="6a1610bebdf296985fd95603-5eea605474085f0040ddc770" tvg-chno="" tvg-name="Wu Tang Collection" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/wu-tang-collection.png" group-title="Plex-All",Wu Tang Collection
 https://jmp2.uk/plex-6a1610bebdf296985fd95603-5eea605474085f0040ddc770.m3u8
 #EXTINF:-1 channel-id="647f8d22a2fc3fadb4721685-5eea605474085f0040ddc770-ca" tvg-id="647f8d22a2fc3fadb4721685-5eea605474085f0040ddc770" tvg-chno="" tvg-name="Wu Tang Collection" tvg-logo="https://provider-static.plex.tv/epg/images/ott_channels/logos/wu-tang-collection.png" group-title="Plex-All",Wu Tang Collection
@@ -26332,7 +26340,7 @@ https://jmp2.uk/plex-64305451fc3be5947773c339-62efba6588a16bb7d6b6fb58.m3u8
 https://playztv.pages.dev/promo/master.m3u8
 # By Abu SAEEID X Noob
 # Github @abusaeeidx
-# Update on 2026-12-26 03:35:39 (BD Time)
+# Update on 2026-12-26 07:45:15 (BD Time)
 # Note: I do not host any content, everything is publicly available.
 
 #EXTINF:-1 tvg-id="fallback" tvg-name="Fallback Channel" tvg-logo="https://abusaeeidx.github.io/Support/images/offline.jpg" group-title="CricHD",Fallback Channel
@@ -26341,7 +26349,7 @@ https://raw.githubusercontent.com/HelloPeopleTv4you/IPTV-Playlist/refs/heads/mai
 # 🖥️ Developed by: Abu SAEEID X Noob
 # 🔗 GitHub/Telegram: @abusaeeidx
 # 📡 IPTV Telegram Channels: @xfireflixbd
-# 🕒 Last Updated: 2026-12-25 09:51:45 AM (BD Time)
+# 🕒 Last Updated: 2026-12-26 09:49:35 AM (BD Time)
 # 📺 Channels Count : 69
 # 📜 Disclaimer:
 # 🎯 This tool does NOT host any content.
@@ -27763,7 +27771,7 @@ https://ott.udptv.xyz/stream/astro/wsport/master.m3u8?u=cocked&p=dd0abb52723d22a
 # 🖥️ Developed by: Abu SAEEID X Noob
 # 🔗 GitHub/Telegram: @abusaeeidx
 # 📡 IPTV Telegram Channels: @xfireflixbd
-# 🕒 Last Updated: 2026-12-25 09:51:45 AM (BD Time)
+# 🕒 Last Updated: 2026-12-26 09:49:35 AM (BD Time)
 # 📺 Channels Count : 54
 # 📜 Disclaimer:
 # 🎯 This tool does NOT host any content.
@@ -27855,7 +27863,7 @@ https://todayhls.wns.live/hls/stream.m3u8
 https://tfnhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="Wnslive",-1 tvg-id="PersianaTravel.fr@SD",Persiana Travel
 https://mardomhls.wns.live/hls/stream.m3u8
-#EXTINF:-1 group-title="Wnslive",-1 tvg-id="PMC.ae@SD",PMC
+#EXTINF:-1 group-title="Wnslive",-1 tvg-id="PMC.ae@SD",PMC (1080p)
 https://pmchls.wns.live/hls/stream.m3u8
 #EXTINF:-1 group-title="Wnslive",-1 tvg-id="PMCRoyale.ae@SD",PMC Royale (1080p)
 https://pmcrohls.wns.live/hls/stream.m3u8
@@ -29435,7 +29443,7 @@ https://d4whmvwm0rdvi.cloudfront.net/10007/99993020/hls/master.m3u8?ads.xumo_cha
 # 🖥 Developed by: Abu SAEEID X Noob
 # 🔗 GitHub/Telegram: @abusaeeidx
 # 📡 IPTV Telegram Channels: @xfireflixbd
-# 🕒 Last Updated: 2026-12-25 09:36 AM (BD Time)
+# 🕒 Last Updated: 2026-12-26 09:33 AM (BD Time)
 # 📜 Disclaimer:
 # 🎯 This tool does NOT host any content.
 # 📌 It aggregates publicly available data for informational purposes only.
