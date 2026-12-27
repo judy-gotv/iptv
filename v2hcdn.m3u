@@ -1,17 +1,28 @@
-
-<?xml version="1.0" encoding="utf-8"?>
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
- "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
-<html>
-  <head>
-    <title>503 Backend.max_conn reached</title>
-  </head>
-  <body>
-    <h1>Error 503 Backend.max_conn reached</h1>
-    <p>Backend.max_conn reached</p>
-    <h3>Error 54113</h3>
-    <p>Details: cache-bur-kbur8200118-BUR 1798333949 2454997149</p>
-    <hr>
-    <p>Varnish cache server</p>
-  </body>
-</html>
+#=================================
+# 🖥️ Developed by: Abu SAEEID X Noob
+# 🔗 GitHub/Telegram: @abusaeeidx
+# 📡 IPTV Telegram Channels: @xfireflixbd
+# 🕒 Last Updated: 2026-12-27 09:25:11 AM (BD Time)
+# 📺 Channels Count : 8
+# 📜 Disclaimer:
+# 🎯 This tool does NOT host any content.
+# 📌 It aggregates publicly available data for informational purposes only.
+# 📩 For any issues or concerns, please contact the developer.
+#==================================
+#EXTM3U
+#EXTINF:-1 tvg-id="GMM25.th@SD",GMM 25 (720p)
+https://lb1-live-mv.v2h-cdn.com/hls/ffbf/ugvhgvh/ugvhgvh.m3u8
+#EXTINF:-1 tvg-id="JKN18.th@SD",JKN 18 (1080p)
+https://lb1-live-mv.v2h-cdn.com/hls/ffda/jkn18/jkn18.m3u8
+#EXTINF:-1 tvg-id="DramaChannel.th@SD",MV Mall DD (1080p)
+https://lb1-live-mv.v2h-cdn.com/hls/fdee/mvmalldd/mvmalldd.m3u8
+#EXTINF:-1 tvg-id="One31.th@SD",ONE HD 31 (720p)
+https://lb1-live-mv.v2h-cdn.com/hls/ffba/yogvfi/yogvfi.m3u8
+#EXTINF:-1 tvg-id="Thaiban83.th@SD",Thaiban 83 (576p)
+https://lb1-live-mv.v2h-cdn.com/hls/ffcd/thaibaan/thaibaan.m3u8
+#EXTINF:-1 tvg-id="TNN16.th@SD",TNN 16 (720p)
+https://lb1-live-mv.v2h-cdn.com/hls/ffdc/mugvhogvho/mugvhogvho.m3u8
+#EXTINF:-1 tvg-id="True4U.th@SD",True 4U (720p)
+https://lb1-live-mv.v2h-cdn.com/hls/ffca/mifainp/mifainp.m3u8
+#EXTINF:-1 tvg-id="Channel5.th@SD",TV5 HD (720p)
+https://lb1-live-mv.v2h-cdn.com/hls/fffb/muushk/muushk.m3u8
